@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moon & Mood</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="logo">Moon & Mood</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>Moon & Mood</h1>
+    <p>Lebanese Restaurant & Lounge Experience</p>
+    <span>Beqaa El Gharbi • Baaloul</span>
+
+    <a href="#menu" class="btn">Discover Menu</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <h2>Our Concept</h2>
+    <p>
+      Moon & Mood is a modern Lebanese dining experience inspired by the calm of the moon and the emotion of night atmosphere.
+      A place where food, mood, and design come together.
+    </p>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="section dark">
+  <div class="container">
+    <h2>Menu</h2>
+
+    <div class="menu">
+
+      <div class="item">
+        <h3>Breakfast / فطور لبناني</h3>
+        <p>Labneh, hummus, foul, eggs, vegetables, bread, tea — 10$</p>
+        <p class="ar">لبنة، حمص، فول، بيض، خضار، خبز، شاي — 10$</p>
+      </div>
+
+      <div class="item">
+        <h3>Eggs / بيض</h3>
+        <p>Omelet, fried or boiled eggs — 6$</p>
+        <p class="ar">أومليت أو بيض مقلي أو مسلوق — 6$</p>
+      </div>
+
+      <div class="item">
+        <h3>Manakish / مناقيش</h3>
+        <p>Zaatar, cheese, kishk — 4$ - 6$</p>
+        <p class="ar">زعتر، جبنة، كشك — 4$ - 6$</p>
+      </div>
+
+      <div class="item">
+        <h3>Coffee / قهوة</h3>
+        <p>Espresso, cappuccino, latte, mocha</p>
+        <p class="ar">إسبريسو، كابتشينو، لاتيه، موكا</p>
+      </div>
+
+      <div class="item">
+        <h3>Shawarma / شاورما</h3>
+        <p>Chicken or beef shawarma — 7$</p>
+        <p class="ar">شاورما دجاج أو لحم — 7$</p>
+      </div>
+
+      <div class="item">
+        <h3>Grills / مشاوي</h3>
+        <p>Shish taouk, kafta, lamb chops — 11$ - 15$</p>
+        <p class="ar">شيش طاووق، كفتة، ريش غنم — 11$ - 15$</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+
+    <div class="contact">
+      <p>Beqaa El Gharbi - Baaloul, Lebanon</p>
+      <p>03 889 552</p>
+
+      <a href="https://wa.me/9613889552" class="whatsapp">
+        Book via WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Moon & Mood Restaurant
+</footer>
+
+<script>
+// scroll reveal
+const items = document.querySelectorAll('.item, .section');
+
+window.addEventListener('scroll', () => {
+  items.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
